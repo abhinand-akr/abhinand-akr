@@ -1,3 +1,18 @@
+<div align="center">
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,50:49358A,100:06B6D4&height=190&section=header&text=Abhinand%20K%20Rajeevan&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20React%20%7C%20MERN%20Stack&descAlignY=60&descSize=16&animation=fadeIn"
+  width="100%"
+  alt="Animated header for Abhinand K Rajeevan"
+/>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+useful+web+applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Learning%2C+building%2C+and+shipping+projects"
+  alt="Typing animation: building web applications and learning full-stack development"
+/>
+
+</div>
+
 # Hi, I'm Abhinand K Rajeevan 👋
 
 ### Software Developer | React.js | JavaScript | MERN Stack
@@ -64,4 +79,6 @@ My personal portfolio showcasing my projects and development work.
 
 ---
 
-*Thanks for visiting my profile!*
+<div align="center">
+  <sub>Thanks for visiting my profile. More projects in progress.</sub>
+</div>
